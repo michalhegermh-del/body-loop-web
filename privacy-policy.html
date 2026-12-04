@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zásady ochrany soukromí / Privacy Policy – Body Loop</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f8fa;
+      --card: #ffffff;
+      --text: #1b1f24;
+      --muted: #59636e;
+      --border: #d8dee4;
+      --accent: #1b6ef3;
+      --accent-soft: rgba(27, 110, 243, 0.1);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1117;
+        --card: #161b22;
+        --text: #e6edf3;
+        --muted: #8b949e;
+        --border: #30363d;
+        --accent: #58a6ff;
+        --accent-soft: rgba(88, 166, 255, 0.15);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 48px;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+    }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 18px;
+      margin-bottom: 24px;
+    }
+    .brand {
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+    .lang-switch {
+      display: inline-flex;
+      gap: 6px;
+      background: var(--bg);
+      padding: 4px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 6px 12px;
+      border-radius: 7px;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+    h1 {
+      font-size: 1.75rem;
+      line-height: 1.25;
+      margin: 0 0 8px;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 24px;
+    }
+    h2 {
+      font-size: 1.18rem;
+      margin: 28px 0 10px;
+      padding-top: 6px;
+    }
+    p, li {
+      font-size: 0.98rem;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 14px;
+    }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); }
+    .box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin: 14px 0;
+      font-size: 0.94rem;
+    }
+    .hidden { display: none; }
+    @media (max-width: 600px) {
+      .container { padding: 22px 18px; }
+      h1 { font-size: 1.45rem; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="topbar">
+      <div class="brand">Body Loop (Android)</div>
+      <div class="lang-switch" role="tablist" aria-label="Language">
+        <button id="btn-cs" class="lang-btn active" type="button" onclick="setLang('cs')">Čeština</button>
+        <button id="btn-en" class="lang-btn" type="button" onclick="setLang('en')">English</button>
+      </div>
+    </div>
+
+    <section id="lang-cs" lang="cs">
+      <h1>Zásady ochrany soukromí</h1>
+      <div class="meta">
+        Aplikace: <strong>Body Loop</strong> (<code>com.aistudio.calisthenics.fitqz</code>)<br />
+        Poslední aktualizace: <strong>4. 12. 2026</strong><br />
+        Kontakt na vývojáře: <a href="mailto:michal.heger.MH@gmail.com">michal.heger.MH@gmail.com</a>
+      </div>
+
+      <p>
+        Tyto Zásady ochrany soukromí vysvětlují, jaké údaje mobilní aplikace <strong>Body Loop</strong> zpracovává,
+        pro jaké účely je používá a jak můžete svá data i souhlas s reklamami spravovat.
+      </p>
+
+      <h2>1. Lokální tréninková data v zařízení</h2>
+      <p>
+        Aplikaci Body Loop můžete používat plně bez registrace. Vaše tréninkové plány, záznamy odcvičených sérií,
+        vlastní cviky, záznamy hmotnosti, nastavení zvuku/notifikací a tělesné parametry (přesnější výpočet kalorií
+        a skóre) jsou ukládány lokálně ve vašem zařízení.
+      </p>
+
+      <h2>2. Volitelný účet, cloudová synchronizace a Výzvy</h2>
+      <p>
+        Pokud se dobrovolně přihlásíte (přes Google účet nebo e-mail a heslo), využívá aplikace služby
+        <strong>Google Firebase</strong> (Firebase Authentication, Cloud Firestore a Firebase App Check) pro:
+      </p>
+      <ul>
+        <li>bezpečné ověření účtu a zálohu/synchronizaci tréninkových dat mezi zařízeními,</li>
+        <li>uložení přezdívky a volitelného profilového obrázku (vybraného z Google účtu nebo přes systémový Android Photo Picker),</li>
+        <li>fungování komunitních funkcí – tréninkových místností, žebříčků, týdenní ligy, chatu v místnosti a sdílení plánů či tréninků pomocí kódu.</li>
+      </ul>
+
+      <h2>3. AI trenér a generování plánů</h2>
+      <p>
+        Při využití AI asistenta nebo generátoru tréninkového plánu jsou zadané textové dotazy a základní fitness
+        parametry (cíl, úroveň, váha/výška, dostupné vybavení) odeslány prostřednictvím <strong>Firebase AI Logic (Gemini)</strong>
+        za účelem vygenerování doporučení a tréninkového rozpisu.
+      </p>
+
+      <h2>4. Reklamy a správa souhlasu (Google AdMob &amp; UMP)</h2>
+      <p>
+        Aplikace zobrazuje reklamy (odměněné video během pauz mezi koly a banner při generování AI plánu)
+        prostřednictvím služby <strong>Google AdMob</strong>. V zemích EHP, Spojeném království a Švýcarsku
+        aplikace před načtením reklam vyžaduje vaše rozhodnutí v oficiálním dialogu souhlasu
+        <strong>Google User Messaging Platform (UMP)</strong>.
+      </p>
+      <ul>
+        <li>Podle vaší volby může Google AdMob zpracovávat reklamní identifikátory zařízení, IP adresu a diagnostické údaje pro doručování personalizovaných nebo nepersonalizovaných reklam a ochranu proti podvodnému provozu.</li>
+        <li>Svůj souhlas můžete kdykoli upravit nebo odvolat přímo v aplikaci v sekci <strong>Obecné nastavení → Možnosti ochrany soukromí</strong>.</li>
+      </ul>
+      <div class="box">
+        Více o tom, jak Google používá data z aplikací partnerů:
+        <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">
+          policies.google.com/technologies/partner-sites
+        </a>
+      </div>
+
+      <h2>5. Oprávnění zařízení</h2>
+      <ul>
+        <li><strong>Mikrofon (volitelné):</strong> Používá se výhradně při stisknutí tlačítka diktování u AI trenéra pro převod řeči na text přes systémovou službu Android. Zvuk neukládáme.</li>
+        <li><strong>Notifikace (volitelné):</strong> Slouží k připomínkám tréninku, pozvánkám do místností a povzbuzení od přátel.</li>
+        <li><strong>Internet a stav sítě:</strong> Nutné pro cloudovou synchronizaci, výzvy, AI asistenta a načítání reklam.</li>
+      </ul>
+
+      <h2>6. Uchovávání a smazání dat</h2>
+      <p>
+        Lokální data v zařízení smažete odinstalováním aplikace nebo odhlášením z účtu v dialogu Profil.
+        Pokud jste si vytvořili cloudový účet a přejete si trvale smazat svůj účet i všechna data uložená
+        v Cloud Firestore, napište prosím na <a href="mailto:michal.heger.MH@gmail.com">michal.heger.MH@gmail.com</a>
+        z e-mailové adresy spojené s vaším účtem (žádosti vyřizujeme bez zbytečného odkladu, nejpozději do 30 dnů).
+      </p>
+
+      <h2>7. Ochrana soukromí dětí</h2>
+      <p>
+        Aplikace Body Loop není určena dětem mladším 13 let (respektive věkové hranice vyžadující souhlas rodičů
+        podle místních předpisů) a vědomě neshromažďuje jejich osobní údaje.
+      </p>
+
+      <h2>8. Kontakt a změny zásad</h2>
+      <p>
+        V případě dotazů ohledně ochrany soukromí nás kontaktujte na
+        <a href="mailto:michal.heger.MH@gmail.com">michal.heger.MH@gmail.com</a>.
+        Tyto zásady můžeme příležitostně aktualizovat při přidání nových funkcí aplikace.
+      </p>
+    </section>
+
+    <section id="lang-en" lang="en" class="hidden">
+      <h1>Privacy Policy</h1>
+      <div class="meta">
+        App: <strong>Body Loop</strong> (<code>com.aistudio.calisthenics.fitqz</code>)<br />
+        Last updated: <strong>December 4, 2026</strong><br />
+        Developer contact: <a href="mailto:michal.heger.MH@gmail.com">michal.heger.MH@gmail.com</a>
+      </div>
+
+      <p>
+        This Privacy Policy explains what information the <strong>Body Loop</strong> Android app processes,
+        why it is used, and how you can manage your data and advertising consent.
+      </p>
+
+      <h2>1. Local Workout Data</h2>
+      <p>
+        You can use Body Loop without creating an account. Workout plans, logged sets and repetitions,
+        custom exercises, weight logs, audio/notification preferences, and body metrics (used for calorie
+        and score calculations) are stored locally on your device.
+      </p>
+
+      <h2>2. Optional Account, Cloud Sync &amp; Challenges</h2>
+      <p>
+        If you choose to sign in (via Google Sign-In or email and password), the app uses
+        <strong>Google Firebase</strong> (Firebase Authentication, Cloud Firestore, and Firebase App Check) to:
+      </p>
+      <ul>
+        <li>authenticate your account and back up/sync your workouts and plans across devices,</li>
+        <li>store your nickname and optional profile photo (selected from your Google profile or via the Android Photo Picker),</li>
+        <li>power social features including training rooms, leaderboards, weekly leagues, room chat, and workout share codes.</li>
+      </ul>
+
+      <h2>3. AI Coach &amp; Plan Generation</h2>
+      <p>
+        When you use the AI Coach or AI workout plan generator, your prompt and fitness parameters
+        (such as goal, experience level, body metrics, and available equipment) are sent through
+        <strong>Firebase AI Logic (Gemini)</strong> to generate personalized workout plans and coaching responses.
+      </p>
+
+      <h2>4. Advertising &amp; Consent Management (Google AdMob &amp; UMP)</h2>
+      <p>
+        Body Loop displays ads (rewarded video ads during rest breaks and a banner ad while generating an AI plan)
+        via <strong>Google AdMob</strong>. For users in the EEA, the UK, and Switzerland, the app requests
+        consent using Google’s <strong>User Messaging Platform (UMP)</strong> before initializing ads.
+      </p>
+      <ul>
+        <li>Depending on your consent choice, Google AdMob may process device advertising identifiers, IP address, and diagnostics to deliver personalized or non-personalized ads and prevent invalid traffic.</li>
+        <li>You can review or withdraw your consent at any time inside the app under <strong>General Settings → Privacy Options</strong>.</li>
+      </ul>
+      <div class="box">
+        Learn more about how Google uses information from partner apps:
+        <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">
+          policies.google.com/technologies/partner-sites
+        </a>
+      </div>
+
+      <h2>5. Device Permissions</h2>
+      <ul>
+        <li><strong>Microphone (optional):</strong> Used only when you tap voice dictation in the AI Coach to convert speech to text via Android’s speech service. Audio recordings are not stored by Body Loop.</li>
+        <li><strong>Notifications (optional):</strong> Used for workout reminders, room invites, and friend encouragements.</li>
+        <li><strong>Internet &amp; Network State:</strong> Required for optional cloud sync, challenges, AI features, and ad delivery.</li>
+      </ul>
+
+      <h2>6. Data Retention &amp; Deletion</h2>
+      <p>
+        You can remove local device data at any time by signing out or uninstalling the app.
+        To request permanent deletion of your cloud account and all associated Firestore data,
+        please email <a href="mailto:michal.heger.MH@gmail.com">michal.heger.MH@gmail.com</a> from your
+        registered email address. Requests are processed promptly and within 30 days.
+      </p>
+
+      <h2>7. Children’s Privacy</h2>
+      <p>
+        Body Loop is not directed at children under 13 (or the minimum age required by local law)
+        and does not knowingly collect personal data from children.
+      </p>
+
+      <h2>8. Contact &amp; Updates</h2>
+      <p>
+        If you have any questions about this Privacy Policy, please contact
+        <a href="mailto:michal.heger.MH@gmail.com">michal.heger.MH@gmail.com</a>.
+        We may update this policy periodically as app features evolve.
+      </p>
+    </section>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      document.getElementById('lang-cs').classList.toggle('hidden', lang !== 'cs');
+      document.getElementById('lang-en').classList.toggle('hidden', lang !== 'en');
+      document.getElementById('btn-cs').classList.toggle('active', lang === 'cs');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.documentElement.lang = lang;
+    }
+  </script>
+</body>
+</html>
